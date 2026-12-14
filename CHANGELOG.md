@@ -4,6 +4,19 @@ Todas as mudanças relevantes do ARA 407 — Fôlego são registradas aqui.
 O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/)
 e o versionamento é o [SemVer](https://semver.org/lang/pt-BR/).
 
+## [Não lançado]
+
+### Alterado
+
+- Redesenho da interface em 2026-12-14: o Fôlego vira um espirômetro de
+  consultório anos 50 (verde-menta e creme) — tambor de papel
+  milimétrico onde a caneta traça o peso acumulado dos arquivos, dois
+  mostradores analógicos redondos (nota e tamanho em escala log) e
+  ficha clínica datilografada e carimbada. O retorno desenha a curva
+  laranja sobre o mesmo papel. Núcleo, CLI, API JSON e valores intactos;
+  `grafico.svg`, `assets/logo.svg`, `assets/print.png` e
+  `assets/demo.gif` (820×460) regenerados na nova identidade.
+
 ## [0.1.0] - 2026-12-14
 
 ### Adicionado

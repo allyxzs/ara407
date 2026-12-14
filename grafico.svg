@@ -1,29 +1,143 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
-  <rect width="820" height="460" fill="#f6f1e3"/>
-  <rect x="14" y="14" width="792" height="432" fill="none" stroke="#0f4c5c" stroke-width="1.5"/>
-  <text x="40" y="58" font-family="Georgia, serif" font-size="27" fill="#0f4c5c">ARA 407 — Fôlego</text>
-  <text x="40" y="84" font-family="Georgia, serif" font-size="15" font-style="italic" fill="#7a7263">Quanto ar o seu projeto respira · 458.240 bytes (447,50 KiB) em 10 arquivos</text>
-  <line x1="40" y1="104" x2="780" y2="104" stroke="#2a7f8f" stroke-width="1"/>
-  <text x="40" y="146" font-family="ui-monospace, monospace" font-size="14" fill="#22303a">.gif</text>
-  <rect x="170" y="128" width="430.0" height="26" rx="3" fill="#d97b2f"/>
-  <text x="610" y="146" font-family="ui-monospace, monospace" font-size="13" fill="#22303a">245.760 bytes · 53,63%</text>
-  <text x="40" y="184" font-family="ui-monospace, monospace" font-size="14" fill="#22303a">.png</text>
-  <rect x="170" y="166" width="229.3" height="26" rx="3" fill="#0f4c5c"/>
-  <text x="409" y="184" font-family="ui-monospace, monospace" font-size="13" fill="#22303a">131.072 bytes · 28,60%</text>
-  <text x="40" y="222" font-family="ui-monospace, monospace" font-size="14" fill="#22303a">.rs</text>
-  <rect x="170" y="204" width="59.1" height="26" rx="3" fill="#0f4c5c"/>
-  <text x="239" y="222" font-family="ui-monospace, monospace" font-size="13" fill="#22303a">33.792 bytes · 7,37%</text>
-  <text x="40" y="260" font-family="ui-monospace, monospace" font-size="14" fill="#22303a">.csv</text>
-  <rect x="170" y="242" width="57.3" height="26" rx="3" fill="#0f4c5c"/>
-  <text x="237" y="260" font-family="ui-monospace, monospace" font-size="13" fill="#22303a">32.768 bytes · 7,15%</text>
-  <text x="40" y="298" font-family="ui-monospace, monospace" font-size="14" fill="#22303a">.md</text>
-  <rect x="170" y="280" width="21.5" height="26" rx="3" fill="#0f4c5c"/>
-  <text x="202" y="298" font-family="ui-monospace, monospace" font-size="13" fill="#22303a">12.288 bytes · 2,68%</text>
-  <text x="40" y="336" font-family="ui-monospace, monospace" font-size="14" fill="#22303a">.svg</text>
-  <rect x="170" y="318" width="3.6" height="26" rx="3" fill="#0f4c5c"/>
-  <text x="184" y="336" font-family="ui-monospace, monospace" font-size="13" fill="#22303a">2.048 bytes · 0,45%</text>
-  <text x="40" y="374" font-family="ui-monospace, monospace" font-size="14" fill="#22303a">.toml</text>
-  <rect x="170" y="356" width="2.0" height="26" rx="3" fill="#0f4c5c"/>
-  <text x="182" y="374" font-family="ui-monospace, monospace" font-size="13" fill="#22303a">512 bytes · 0,11%</text>
-  <text x="40" y="430" font-family="Georgia, serif" font-size="14" fill="#0f4c5c">Nota de fôlego: 67,8/100 (respirando bem) · maior arquivo: assets/demo.gif (245.760 bytes)</text>
+  <rect width="820" height="460" fill="#dcead9"/>
+  <rect x="12" y="12" width="796" height="436" rx="22" fill="#f4edd8" stroke="#1d4a3e" stroke-width="2.5"/>
+  <circle cx="30" cy="30" r="6" fill="#9aa39b" stroke="#4c5a50"/>
+  <line x1="26" y1="33" x2="34" y2="27" stroke="#46534a" stroke-width="1.6"/>
+  <circle cx="790" cy="30" r="6" fill="#9aa39b" stroke="#4c5a50"/>
+  <line x1="786" y1="33" x2="794" y2="27" stroke="#46534a" stroke-width="1.6"/>
+  <circle cx="30" cy="430" r="6" fill="#9aa39b" stroke="#4c5a50"/>
+  <line x1="26" y1="433" x2="34" y2="427" stroke="#46534a" stroke-width="1.6"/>
+  <circle cx="790" cy="430" r="6" fill="#9aa39b" stroke="#4c5a50"/>
+  <line x1="786" y1="433" x2="794" y2="427" stroke="#46534a" stroke-width="1.6"/>
+  <text x="44" y="52" font-family="Verdana, sans-serif" font-size="10" letter-spacing="3" fill="#2e6f5e">CLÍNICA DE DESEMPENHO LOCAL · MODELO 407</text>
+  <text x="44" y="84" font-family="Georgia, serif" font-size="29" fill="#1d4a3e">ARA 407 — Fôlego</text>
+  <text x="44" y="106" font-family="Georgia, serif" font-size="14.5" font-style="italic" fill="#6d7263">Quanto ar o seu projeto respira · 458.240 bytes (447,50 KiB) em 10 arquivos</text>
+  <rect x="84" y="132" width="464" height="240" fill="#fdf8e7" stroke="#d8cba4"/>
+  <line x1="84.0" y1="132" x2="84.0" y2="372" stroke="#dd9a5f" stroke-width="1.1"/>
+  <line x1="95.6" y1="132" x2="95.6" y2="372" stroke="#9fc6a8" stroke-width="0.6"/>
+  <line x1="107.2" y1="132" x2="107.2" y2="372" stroke="#9fc6a8" stroke-width="0.6"/>
+  <line x1="118.8" y1="132" x2="118.8" y2="372" stroke="#9fc6a8" stroke-width="0.6"/>
+  <line x1="130.4" y1="132" x2="130.4" y2="372" stroke="#9fc6a8" stroke-width="0.6"/>
+  <line x1="142.0" y1="132" x2="142.0" y2="372" stroke="#9fc6a8" stroke-width="0.6"/>
+  <line x1="153.6" y1="132" x2="153.6" y2="372" stroke="#9fc6a8" stroke-width="0.6"/>
+  <line x1="165.2" y1="132" x2="165.2" y2="372" stroke="#9fc6a8" stroke-width="0.6"/>
+  <line x1="176.8" y1="132" x2="176.8" y2="372" stroke="#9fc6a8" stroke-width="0.6"/>
+  <line x1="188.4" y1="132" x2="188.4" y2="372" stroke="#9fc6a8" stroke-width="0.6"/>
+  <line x1="200.0" y1="132" x2="200.0" y2="372" stroke="#9fc6a8" stroke-width="0.6"/>
+  <line x1="211.6" y1="132" x2="211.6" y2="372" stroke="#9fc6a8" stroke-width="0.6"/>
+  <line x1="223.2" y1="132" x2="223.2" y2="372" stroke="#9fc6a8" stroke-width="0.6"/>
+  <line x1="234.8" y1="132" x2="234.8" y2="372" stroke="#9fc6a8" stroke-width="0.6"/>
+  <line x1="246.4" y1="132" x2="246.4" y2="372" stroke="#9fc6a8" stroke-width="0.6"/>
+  <line x1="258.0" y1="132" x2="258.0" y2="372" stroke="#9fc6a8" stroke-width="0.6"/>
+  <line x1="269.6" y1="132" x2="269.6" y2="372" stroke="#9fc6a8" stroke-width="0.6"/>
+  <line x1="281.2" y1="132" x2="281.2" y2="372" stroke="#9fc6a8" stroke-width="0.6"/>
+  <line x1="292.8" y1="132" x2="292.8" y2="372" stroke="#9fc6a8" stroke-width="0.6"/>
+  <line x1="304.4" y1="132" x2="304.4" y2="372" stroke="#9fc6a8" stroke-width="0.6"/>
+  <line x1="316.0" y1="132" x2="316.0" y2="372" stroke="#dd9a5f" stroke-width="1.1"/>
+  <line x1="327.6" y1="132" x2="327.6" y2="372" stroke="#9fc6a8" stroke-width="0.6"/>
+  <line x1="339.2" y1="132" x2="339.2" y2="372" stroke="#9fc6a8" stroke-width="0.6"/>
+  <line x1="350.8" y1="132" x2="350.8" y2="372" stroke="#9fc6a8" stroke-width="0.6"/>
+  <line x1="362.4" y1="132" x2="362.4" y2="372" stroke="#9fc6a8" stroke-width="0.6"/>
+  <line x1="374.0" y1="132" x2="374.0" y2="372" stroke="#dd9a5f" stroke-width="1.1"/>
+  <line x1="385.6" y1="132" x2="385.6" y2="372" stroke="#9fc6a8" stroke-width="0.6"/>
+  <line x1="397.2" y1="132" x2="397.2" y2="372" stroke="#9fc6a8" stroke-width="0.6"/>
+  <line x1="408.8" y1="132" x2="408.8" y2="372" stroke="#9fc6a8" stroke-width="0.6"/>
+  <line x1="420.4" y1="132" x2="420.4" y2="372" stroke="#9fc6a8" stroke-width="0.6"/>
+  <line x1="432.0" y1="132" x2="432.0" y2="372" stroke="#dd9a5f" stroke-width="1.1"/>
+  <line x1="443.6" y1="132" x2="443.6" y2="372" stroke="#9fc6a8" stroke-width="0.6"/>
+  <line x1="455.2" y1="132" x2="455.2" y2="372" stroke="#9fc6a8" stroke-width="0.6"/>
+  <line x1="466.8" y1="132" x2="466.8" y2="372" stroke="#9fc6a8" stroke-width="0.6"/>
+  <line x1="478.4" y1="132" x2="478.4" y2="372" stroke="#9fc6a8" stroke-width="0.6"/>
+  <line x1="490.0" y1="132" x2="490.0" y2="372" stroke="#dd9a5f" stroke-width="1.1"/>
+  <line x1="501.6" y1="132" x2="501.6" y2="372" stroke="#9fc6a8" stroke-width="0.6"/>
+  <line x1="513.2" y1="132" x2="513.2" y2="372" stroke="#9fc6a8" stroke-width="0.6"/>
+  <line x1="524.8" y1="132" x2="524.8" y2="372" stroke="#9fc6a8" stroke-width="0.6"/>
+  <line x1="536.4" y1="132" x2="536.4" y2="372" stroke="#9fc6a8" stroke-width="0.6"/>
+  <line x1="548.0" y1="132" x2="548.0" y2="372" stroke="#dd9a5f" stroke-width="1.1"/>
+  <line x1="84" y1="132.0" x2="548" y2="132.0" stroke="#dd9a5f" stroke-width="1.1"/>
+  <line x1="84" y1="144.0" x2="548" y2="144.0" stroke="#9fc6a8" stroke-width="0.6"/>
+  <line x1="84" y1="156.0" x2="548" y2="156.0" stroke="#9fc6a8" stroke-width="0.6"/>
+  <line x1="84" y1="168.0" x2="548" y2="168.0" stroke="#9fc6a8" stroke-width="0.6"/>
+  <line x1="84" y1="180.0" x2="548" y2="180.0" stroke="#9fc6a8" stroke-width="0.6"/>
+  <line x1="84" y1="192.0" x2="548" y2="192.0" stroke="#dd9a5f" stroke-width="1.1"/>
+  <line x1="84" y1="204.0" x2="548" y2="204.0" stroke="#9fc6a8" stroke-width="0.6"/>
+  <line x1="84" y1="216.0" x2="548" y2="216.0" stroke="#9fc6a8" stroke-width="0.6"/>
+  <line x1="84" y1="228.0" x2="548" y2="228.0" stroke="#9fc6a8" stroke-width="0.6"/>
+  <line x1="84" y1="240.0" x2="548" y2="240.0" stroke="#9fc6a8" stroke-width="0.6"/>
+  <line x1="84" y1="252.0" x2="548" y2="252.0" stroke="#dd9a5f" stroke-width="1.1"/>
+  <line x1="84" y1="264.0" x2="548" y2="264.0" stroke="#9fc6a8" stroke-width="0.6"/>
+  <line x1="84" y1="276.0" x2="548" y2="276.0" stroke="#9fc6a8" stroke-width="0.6"/>
+  <line x1="84" y1="288.0" x2="548" y2="288.0" stroke="#9fc6a8" stroke-width="0.6"/>
+  <line x1="84" y1="300.0" x2="548" y2="300.0" stroke="#9fc6a8" stroke-width="0.6"/>
+  <line x1="84" y1="312.0" x2="548" y2="312.0" stroke="#dd9a5f" stroke-width="1.1"/>
+  <line x1="84" y1="324.0" x2="548" y2="324.0" stroke="#9fc6a8" stroke-width="0.6"/>
+  <line x1="84" y1="336.0" x2="548" y2="336.0" stroke="#9fc6a8" stroke-width="0.6"/>
+  <line x1="84" y1="348.0" x2="548" y2="348.0" stroke="#9fc6a8" stroke-width="0.6"/>
+  <line x1="84" y1="360.0" x2="548" y2="360.0" stroke="#9fc6a8" stroke-width="0.6"/>
+  <line x1="84" y1="372.0" x2="548" y2="372.0" stroke="#dd9a5f" stroke-width="1.1"/>
+  <text x="77" y="136" text-anchor="end" font-family="'Courier New', monospace" font-size="11" fill="#6d7263">100%</text>
+  <text x="77" y="196" text-anchor="end" font-family="'Courier New', monospace" font-size="11" fill="#6d7263">75%</text>
+  <text x="77" y="256" text-anchor="end" font-family="'Courier New', monospace" font-size="11" fill="#6d7263">50%</text>
+  <text x="77" y="316" text-anchor="end" font-family="'Courier New', monospace" font-size="11" fill="#6d7263">25%</text>
+  <text x="77" y="376" text-anchor="end" font-family="'Courier New', monospace" font-size="11" fill="#6d7263">0</text>
+  <text x="548" y="390" text-anchor="end" font-family="'Courier New', monospace" font-size="11" fill="#6d7263">arquivos, do maior para o menor →</text>
+  <path d="M84.0 372.0 L130.4 243.3 L176.8 174.6 L223.2 157.5 L269.6 147.8 L316.0 143.0 L362.4 138.7 L408.8 135.5 L455.2 133.3 L501.6 132.3 L548.0 132.0 L548 372 L84 372 Z" fill="#dcead9" opacity="0.35"/>
+  <path d="M84.0 372.0 L130.4 243.3 L176.8 174.6 L223.2 157.5 L269.6 147.8 L316.0 143.0 L362.4 138.7 L408.8 135.5 L455.2 133.3 L501.6 132.3 L548.0 132.0" fill="none" stroke="#14506b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="130.4" cy="243.3" r="3.2" fill="#fdf8e7" stroke="#14506b" stroke-width="1.8"/>
+  <circle cx="176.8" cy="174.6" r="3.2" fill="#fdf8e7" stroke="#14506b" stroke-width="1.8"/>
+  <circle cx="223.2" cy="157.5" r="3.2" fill="#fdf8e7" stroke="#14506b" stroke-width="1.8"/>
+  <circle cx="269.6" cy="147.8" r="3.2" fill="#fdf8e7" stroke="#14506b" stroke-width="1.8"/>
+  <circle cx="316.0" cy="143.0" r="3.2" fill="#fdf8e7" stroke="#14506b" stroke-width="1.8"/>
+  <circle cx="362.4" cy="138.7" r="3.2" fill="#fdf8e7" stroke="#14506b" stroke-width="1.8"/>
+  <circle cx="408.8" cy="135.5" r="3.2" fill="#fdf8e7" stroke="#14506b" stroke-width="1.8"/>
+  <circle cx="455.2" cy="133.3" r="3.2" fill="#fdf8e7" stroke="#14506b" stroke-width="1.8"/>
+  <circle cx="501.6" cy="132.3" r="3.2" fill="#fdf8e7" stroke="#14506b" stroke-width="1.8"/>
+  <circle cx="548.0" cy="132.0" r="3.2" fill="#fdf8e7" stroke="#14506b" stroke-width="1.8"/>
+  <path d="M548.0 132.0 L561.0 113.0 L567.0 119.0 L554.0 136.0 Z" fill="#4a3428"/>
+  <text x="98" y="156" font-family="'Courier New', monospace" font-size="13" fill="#14506b">1º sopro: assets/demo.gif = 53,63% do peso</text>
+  <text x="98" y="176" font-family="'Courier New', monospace" font-size="13" fill="#26332c">extensão mais pesada: .gif — 245.760 bytes · 53,63%</text>
+  <circle cx="648" cy="186" r="52" fill="#1d4a3e"/>
+  <circle cx="648" cy="186" r="47" fill="#fffaf0" stroke="#c9bd9c"/>
+  <line x1="615.1" y1="205.0" x2="609.9" y2="208.0" stroke="#1d4a3e" stroke-width="2"/>
+  <text x="622.9" y="203.5" text-anchor="middle" font-family="'Courier New', monospace" font-size="9.5" fill="#26332c">0</text>
+  <line x1="611.9" y1="174.3" x2="606.2" y2="172.4" stroke="#1d4a3e" stroke-width="2"/>
+  <text x="620.4" y="180.0" text-anchor="middle" font-family="'Courier New', monospace" font-size="9.5" fill="#26332c">20</text>
+  <line x1="632.5" y1="151.3" x2="630.1" y2="145.8" stroke="#1d4a3e" stroke-width="2"/>
+  <text x="636.2" y="162.5" text-anchor="middle" font-family="'Courier New', monospace" font-size="9.5" fill="#26332c">40</text>
+  <line x1="663.5" y1="151.3" x2="665.9" y2="145.8" stroke="#1d4a3e" stroke-width="2"/>
+  <text x="659.8" y="162.5" text-anchor="middle" font-family="'Courier New', monospace" font-size="9.5" fill="#26332c">60</text>
+  <line x1="684.1" y1="174.3" x2="689.8" y2="172.4" stroke="#1d4a3e" stroke-width="2"/>
+  <text x="675.6" y="180.0" text-anchor="middle" font-family="'Courier New', monospace" font-size="9.5" fill="#26332c">80</text>
+  <line x1="680.9" y1="205.0" x2="686.1" y2="208.0" stroke="#1d4a3e" stroke-width="2"/>
+  <text x="673.1" y="203.5" text-anchor="middle" font-family="'Courier New', monospace" font-size="9.5" fill="#26332c">100</text>
+  <line x1="648" y1="186" x2="672.4" y2="159.6" stroke="#c65d1e" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="648" cy="186" r="6" fill="#1d4a3e"/>
+  <text x="648" y="258" text-anchor="middle" font-family="'Courier New', monospace" font-weight="bold" font-size="16" fill="#1d4a3e">67,8/100</text>
+  <text x="648" y="273" text-anchor="middle" font-family="Verdana, sans-serif" font-size="9" letter-spacing="2" fill="#2e6f5e">NOTA DE FÔLEGO</text>
+  <circle cx="648" cy="330" r="52" fill="#1d4a3e"/>
+  <circle cx="648" cy="330" r="47" fill="#fffaf0" stroke="#c9bd9c"/>
+  <line x1="615.1" y1="349.0" x2="609.9" y2="352.0" stroke="#1d4a3e" stroke-width="2"/>
+  <text x="622.9" y="347.5" text-anchor="middle" font-family="'Courier New', monospace" font-size="9.5" fill="#26332c">1K</text>
+  <line x1="610.6" y1="323.4" x2="604.7" y2="322.4" stroke="#1d4a3e" stroke-width="2"/>
+  <text x="619.4" y="328.0" text-anchor="middle" font-family="'Courier New', monospace" font-size="9.5" fill="#26332c">10K</text>
+  <line x1="623.6" y1="300.9" x2="619.7" y2="296.3" stroke="#1d4a3e" stroke-width="2"/>
+  <text x="629.4" y="310.8" text-anchor="middle" font-family="'Courier New', monospace" font-size="9.5" fill="#26332c">100K</text>
+  <line x1="648.0" y1="292.0" x2="648.0" y2="286.0" stroke="#1d4a3e" stroke-width="2"/>
+  <text x="648.0" y="304.0" text-anchor="middle" font-family="'Courier New', monospace" font-size="9.5" fill="#26332c">1M</text>
+  <line x1="672.4" y1="300.9" x2="676.3" y2="296.3" stroke="#1d4a3e" stroke-width="2"/>
+  <text x="666.6" y="310.8" text-anchor="middle" font-family="'Courier New', monospace" font-size="9.5" fill="#26332c">10M</text>
+  <line x1="685.4" y1="323.4" x2="691.3" y2="322.4" stroke="#1d4a3e" stroke-width="2"/>
+  <text x="676.6" y="328.0" text-anchor="middle" font-family="'Courier New', monospace" font-size="9.5" fill="#26332c">100M</text>
+  <line x1="680.9" y1="349.0" x2="686.1" y2="352.0" stroke="#1d4a3e" stroke-width="2"/>
+  <text x="673.1" y="347.5" text-anchor="middle" font-family="'Courier New', monospace" font-size="9.5" fill="#26332c">1G</text>
+  <line x1="648" y1="330" x2="639.6" y2="295.0" stroke="#14506b" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="648" cy="330" r="6" fill="#1d4a3e"/>
+  <text x="648" y="402" text-anchor="middle" font-family="'Courier New', monospace" font-weight="bold" font-size="16" fill="#1d4a3e">458.240 B</text>
+  <text x="648" y="417" text-anchor="middle" font-family="Verdana, sans-serif" font-size="9" letter-spacing="2" fill="#2e6f5e">TAMANHO · LOG</text>
+  <text x="44" y="424" font-family="'Courier New', monospace" font-size="13.5" fill="#1d4a3e">Diagnóstico: respirando bem · maior arquivo: assets/demo.gif (245.760 bytes)</text>
+  <g transform="rotate(-7 716 78)" opacity="0.85">
+    <rect x="648" y="56" width="136" height="42" rx="4" fill="none" stroke="#a63a2a" stroke-width="2.5"/>
+    <text x="716" y="74" text-anchor="middle" font-family="'Courier New', monospace" font-weight="bold" font-size="13" letter-spacing="2" fill="#a63a2a">EXAME LOCAL</text>
+    <text x="716" y="92" text-anchor="middle" font-family="'Courier New', monospace" font-weight="bold" font-size="13" letter-spacing="2" fill="#a63a2a">SEM REDE</text>
+  </g>
 </svg>

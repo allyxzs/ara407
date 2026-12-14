@@ -1,7 +1,7 @@
-![ARA 407 — Fôlego em ação: o ponteiro do espirômetro sobe até 67,8 e a comparação aponta 3 regressões](assets/demo.gif)
+![ARA 407 — Fôlego em ação: a caneta traça a curva no papel milimétrico, os ponteiros dos mostradores sobem até 67,8 e o carimbo marca 3 regressões no retorno](assets/demo.gif)
 
 <p align="center">
-  <img src="assets/logo.svg" alt="Logo do ARA 407 — Fôlego: medidor de ar em azul-petróleo sobre papel" width="150">
+  <img src="assets/logo.svg" alt="Logo do ARA 407 — Fôlego: mostrador analógico redondo em verde-menta e creme, com o traçado no papel milimétrico" width="150">
 </p>
 
 <h1 align="center">ARA 407 — Fôlego</h1>
@@ -14,7 +14,22 @@
   de desenvolvimento que rodam na sua máquina e não mandam código para a nuvem.
 </p>
 
-![Interface do Fôlego: espirômetro em papel e azul-petróleo, nota 67,8, barras por extensão](assets/print.png)
+![Interface do Fôlego: espirômetro de consultório anos 50 em verde-menta e creme — papel milimétrico com o traçado da caneta, dois mostradores analógicos (nota 67,8 e 458.240 B) e ficha clínica carimbada](assets/print.png)
+
+## A interface: um espirômetro de consultório
+
+A página local (`bin/ara407 serve`) é um aparelho de consultório dos anos
+50, em verde-menta e creme: gabinete esmaltado com parafusos, placa de
+identificação e botões de baquelite. No **tambor de papel milimétrico**
+(grade fina verde, grade grossa laranja), a caneta traça o **peso
+acumulado dos arquivos, do maior para o menor** — subida íngreme no
+começo significa projeto concentrado em poucos arquivos; no retorno, a
+caneta laranja desenha a nova curva sobre o mesmo papel. Ao lado, **dois
+mostradores analógicos redondos** com ponteiro: a nota de fôlego (0–100)
+e o tamanho total em escala logarítmica (1 KB a 1 GB). Embaixo, a
+**ficha clínica datilografada e carimbada** ("EXAME LOCAL · SEM REDE")
+traz paciente, diagnóstico, média, mediana, a expiração por extensão e
+a ausculta dos maiores arquivos.
 
 ## O que ele mede
 
@@ -54,7 +69,7 @@ O `demo` usa um exemplo de tamanhos fixos, igual em qualquer máquina:
 | Um mês depois | 1.525.248 bytes (+1.067.008, +232,85%) |
 | Regressões na comparação | 3 (`video.mp4` novo de 1.048.576 bytes, `demo.gif` +20,00%, `README.md` +25,00%) |
 
-![Gráfico de barras por extensão do exemplo, gerado pelo próprio código](grafico.svg)
+![Folha de exame do exemplo, gerada pelo próprio código: traçado no papel milimétrico, mostradores de nota e tamanho e carimbo](grafico.svg)
 
 ## Como rodar
 
@@ -74,7 +89,7 @@ bin/ara407 snapshot ~/meu-projeto antes.json
 bin/ara407 snapshot ~/meu-projeto depois.json
 bin/ara407 compare antes.json depois.json
 
-# interface web local (espirômetro)
+# interface web local (espirômetro de consultório)
 bin/ara407 serve
 # abra http://127.0.0.1:4070
 
@@ -104,7 +119,7 @@ Com `bin/ara407 serve` no ar:
 
 | Método e rota | Resposta |
 |---|---|
-| `GET /` | página do espirômetro (HTML embutido) |
+| `GET /` | página do espirômetro de consultório (HTML embutido) |
 | `GET /api/saude` | `{"ferramenta":"ara407-folego","ok":true,"porta":4070,...}` |
 | `GET /api/exemplo` | medição do exemplo embutido em JSON |
 | `GET /api/scan?pasta=<caminho>` | medição de uma pasta local em JSON |
@@ -159,8 +174,8 @@ ara407/
 │   ├── snapshot.rs         snapshot JSON e comparação com regressões
 │   ├── json.rs             JSON mínimo próprio (leitura e escrita)
 │   ├── exemplo.rs          exemplo embutido de tamanhos fixos
-│   ├── grafico.rs          grafico.svg gerado pelo código
-│   └── web.rs              servidor HTTP em std::net + página do espirômetro
+│   ├── grafico.rs          grafico.svg: folha de exame gerada pelo código
+│   └── web.rs              servidor HTTP em std::net + espirômetro de consultório
 ├── tests/integracao.rs     testes de ponta a ponta pelo binário
 ├── assets/                 logo.svg, print.png e demo.gif (820×460)
 ├── grafico.svg             gráfico do exemplo, conferido no CI
