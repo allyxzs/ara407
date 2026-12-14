@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="18" fill="#f6f1e3"/>
+  <rect x="10" y="10" width="220" height="220" rx="12" fill="none" stroke="#0f4c5c" stroke-width="2"/>
+  <path d="M 42 158 A 78 78 0 0 1 198 158" fill="none" stroke="#ece4cd" stroke-width="20"/>
+  <path d="M 42 158 A 78 78 0 0 1 159.6 86.4" fill="none" stroke="#0f4c5c" stroke-width="20"/>
+  <line x1="120" y1="158" x2="154" y2="98" stroke="#d97b2f" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="120" cy="158" r="9" fill="#0f4c5c"/>
+  <text x="120" y="202" text-anchor="middle" font-family="Georgia, serif" font-size="30" fill="#0f4c5c">407</text>
+  <text x="120" y="224" text-anchor="middle" font-family="Georgia, serif" font-size="15" font-style="italic" fill="#7a7263">fôlego</text>
+</svg>
