@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
+  <rect width="820" height="460" fill="#f6f1e3"/>
+  <rect x="14" y="14" width="792" height="432" fill="none" stroke="#0f4c5c" stroke-width="1.5"/>
+  <text x="40" y="58" font-family="Georgia, serif" font-size="27" fill="#0f4c5c">ARA 407 — Fôlego</text>
+  <text x="40" y="84" font-family="Georgia, serif" font-size="15" font-style="italic" fill="#7a7263">Quanto ar o seu projeto respira · 458.240 bytes (447,50 KiB) em 10 arquivos</text>
+  <line x1="40" y1="104" x2="780" y2="104" stroke="#2a7f8f" stroke-width="1"/>
+  <text x="40" y="146" font-family="ui-monospace, monospace" font-size="14" fill="#22303a">.gif</text>
+  <rect x="170" y="128" width="430.0" height="26" rx="3" fill="#d97b2f"/>
+  <text x="610" y="146" font-family="ui-monospace, monospace" font-size="13" fill="#22303a">245.760 bytes · 53,63%</text>
+  <text x="40" y="184" font-family="ui-monospace, monospace" font-size="14" fill="#22303a">.png</text>
+  <rect x="170" y="166" width="229.3" height="26" rx="3" fill="#0f4c5c"/>
+  <text x="409" y="184" font-family="ui-monospace, monospace" font-size="13" fill="#22303a">131.072 bytes · 28,60%</text>
+  <text x="40" y="222" font-family="ui-monospace, monospace" font-size="14" fill="#22303a">.rs</text>
+  <rect x="170" y="204" width="59.1" height="26" rx="3" fill="#0f4c5c"/>
+  <text x="239" y="222" font-family="ui-monospace, monospace" font-size="13" fill="#22303a">33.792 bytes · 7,37%</text>
+  <text x="40" y="260" font-family="ui-monospace, monospace" font-size="14" fill="#22303a">.csv</text>
+  <rect x="170" y="242" width="57.3" height="26" rx="3" fill="#0f4c5c"/>
+  <text x="237" y="260" font-family="ui-monospace, monospace" font-size="13" fill="#22303a">32.768 bytes · 7,15%</text>
+  <text x="40" y="298" font-family="ui-monospace, monospace" font-size="14" fill="#22303a">.md</text>
+  <rect x="170" y="280" width="21.5" height="26" rx="3" fill="#0f4c5c"/>
+  <text x="202" y="298" font-family="ui-monospace, monospace" font-size="13" fill="#22303a">12.288 bytes · 2,68%</text>
+  <text x="40" y="336" font-family="ui-monospace, monospace" font-size="14" fill="#22303a">.svg</text>
+  <rect x="170" y="318" width="3.6" height="26" rx="3" fill="#0f4c5c"/>
+  <text x="184" y="336" font-family="ui-monospace, monospace" font-size="13" fill="#22303a">2.048 bytes · 0,45%</text>
+  <text x="40" y="374" font-family="ui-monospace, monospace" font-size="14" fill="#22303a">.toml</text>
+  <rect x="170" y="356" width="2.0" height="26" rx="3" fill="#0f4c5c"/>
+  <text x="182" y="374" font-family="ui-monospace, monospace" font-size="13" fill="#22303a">512 bytes · 0,11%</text>
+  <text x="40" y="430" font-family="Georgia, serif" font-size="14" fill="#0f4c5c">Nota de fôlego: 67,8/100 (respirando bem) · maior arquivo: assets/demo.gif (245.760 bytes)</text>
+</svg>

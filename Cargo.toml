@@ -1,0 +1,18 @@
+[package]
+name = "ara407"
+version = "0.1.0"
+edition = "2021"
+description = "ARA 407 Fôlego — medidor local de tamanho e desempenho de pastas, sem rede e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara407"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara407"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
